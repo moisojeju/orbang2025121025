@@ -3,28 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="제주를 담은 상큼함! 탐나는친구들 리유저블백(봉담이 ver) - 어디든 가볍게, 무엇이든 넉넉하게">
-    <title>탐나는친구들 리유저블백 | 제주를 담은 상큼함</title>
+    <meta name="description" content="탐나는친구들 리유저블백: 흰색(친구들), 주황(봉담이) 두 옵션. 옵션별 개별 선택 1개 상품이며 세트가 아닙니다.">
+    <title>탐나는친구들 리유저블백 | 흰색(친구들) · 주황(봉담이)</title>
     <link rel="stylesheet" href="./style.css">
+    <style>
+        /* 두 옵션 추가 영역과 기존 주황 전용 범위 표시만 적용 */
+        #two-options-hero {height:auto; min-height:0; padding:0; background:#fff9f5;}
+        #two-options-hero .intro-bg {position:relative; width:100%; height:auto; object-fit:contain;}
+        #two-options-hero .intro-overlay::before {display:none;}
+        #two-options-hero .intro-content {position:relative; top:auto; left:auto; transform:none; width:100%; max-width:900px; margin:0 auto; padding:32px 20px 48px; color:#333; text-shadow:none;}
+        #two-options-hero .product-name {color:#a74612;}
+        #two-options-hero .scroll-hint {position:static; display:block; transform:none; margin-top:20px; color:#a74612; animation:none;}
+        #two-options-hero .two-options-ai-note {margin-top:16px; font-size:.9rem; color:#595959;}
+        #two-options {background:#fff;}
+        #two-options .two-options-list {display:flex; flex-wrap:wrap; justify-content:center; gap:16px; list-style:none; margin:0 0 24px;}
+        #two-options .two-options-list li {padding:14px 24px; border:1px solid #c97640; border-radius:12px; background:#fff9f5;}
+        #two-options .two-options-purchase {text-align:center; margin-bottom:16px;}
+        #two-options .two-options-spec-note {padding:20px; background:#fff9f5; border-left:4px solid #c97640; margin-bottom:28px;}
+        #two-options .two-options-detail {display:block; width:100%; max-width:100%; height:auto;}
+        #two-options figcaption {font-size:.9rem; color:#595959; margin-top:12px;}
+        [data-option-scope="orange"] > .container > .orange-only-note {padding:14px 18px; margin-bottom:24px; background:#fff3e8; border-left:4px solid #c97640; color:#713712; font-weight:600;}
+    </style>
 </head>
 <body>
     <!-- 섹션 1: 인트로 (Hook) -->
-    <section class="intro-section">
+    <section class="intro-section" id="two-options-hero">
         <div class="intro-overlay">
-            <img src="./images/jeju-1.jpg" alt="제주 바다와 돌담을 배경으로 바람에 살랑이는 주황색 탐나는친구들 리유저블백, 감성적인 분위기의 제품 메인 사진" class="intro-bg">
+            <img src="./hero-two-options.png" alt="탐나는친구들 리유저블백 흰색(친구들)과 주황(봉담이)을 소개하는 인물 두 옵션 AI 연출 이미지" class="intro-bg">
             <div class="intro-content">
                 <h1 class="main-title">제주를 담은 상큼함! 🍊</h1>
                 <p class="sub-title">어디든 가볍게, 무엇이든 넉넉하게.</p>
-                <h2 class="product-name">탐나는친구들 리유저블백<br><span>(봉담이 ver)</span></h2>
+                <h2 class="product-name">탐나는친구들 리유저블백<br><span>흰색(친구들) · 주황(봉담이)</span></h2>
+                <p class="two-options-ai-note">대표사진은 AI 연출 이미지입니다. 실제 제품의 크기·색감은 차이가 있을 수 있습니다.</p>
                 <a href="https://www.miricanvas.com/v/1222t8y" target="_blank" class="intro-button">상품리스트 보기</a>
                 <a href="#cta" class="scroll-hint">↓</a>
             </div>
         </div>
     </section>
 
-    <!-- 섹션 2: 디자인 & 감성 -->
-    <section class="design-section">
+    <!-- 두 옵션 추가 안내: 기존 상세는 아래에 보존 -->
+    <section id="two-options" aria-labelledby="two-options-title">
         <div class="container">
+            <h2 class="section-title" id="two-options-title">두 가지 디자인, 하나씩 선택하세요</h2>
+            <ul class="two-options-list">
+                <li><strong>흰색(친구들)</strong></li>
+                <li><strong>주황(봉담이)</strong></li>
+            </ul>
+            <p class="two-options-purchase"><strong>개별 선택 1개 상품입니다. 두 개 세트가 아닙니다.</strong></p>
+            <p class="two-options-spec-note">아래 기존 상세의 소재·치수·생활방수·수납 및 휴대성 안내는 주황(봉담이) 전용입니다. 흰색(친구들)의 소재·치수·기능은 확인된 정보가 없어 동일하다고 안내하지 않습니다. 구매 전 문의해 주세요.</p>
+            <figure>
+                <img class="two-options-detail" src="./detail-two-options.jpg" alt="탐나는친구들 리유저블백 흰색(친구들)과 주황(봉담이) 두 옵션 상단 상세 안내" loading="lazy">
+                <figcaption>인물 및 사용 장면은 AI 연출 이미지입니다. 옵션명과 구매 단위는 위 텍스트를 확인해 주세요.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- 섹션 2: 디자인 & 감성 -->
+    <section class="design-section" data-option-scope="orange">
+        <div class="container">
+            <p class="orange-only-note">주황(봉담이) 전용 기존 상세 안내 · 흰색(친구들) 사양에는 적용되지 않습니다.</p>
             <h2 class="section-title">👀 시선 집중! 기분까지 상큼해지는 컬러</h2>
             <div class="design-grid">
                 <div class="design-image">
@@ -43,8 +80,9 @@
     </section>
 
     <!-- 섹션 3: 수납력 & 실용성 -->
-    <section class="storage-section">
+    <section class="storage-section" data-option-scope="orange">
         <div class="container">
+            <p class="orange-only-note">주황(봉담이) 전용 기존 상세 안내 · 흰색(친구들) 사양에는 적용되지 않습니다.</p>
             <h2 class="section-title">🧳 이게 다 들어간다고? 괴물 같은 수납력!</h2>
             <p class="intro-text">작아 보인다고 얕보지 마세요. 도라에몽 주머니처럼 넣어도 넣어도 계속 들어가는 놀라운 수납력을 경험하세요.</p>
 
@@ -81,8 +119,9 @@
     </section>
 
     <!-- 섹션 4: 내구성 & 휴대성 -->
-    <section class="durability-section">
+    <section class="durability-section" data-option-scope="orange">
         <div class="container">
+            <p class="orange-only-note">주황(봉담이) 전용 기존 상세 안내 · 흰색(친구들) 사양에는 적용되지 않습니다.</p>
             <h2 class="section-title">💪 튼튼하니까, 매일매일 부담 없이!</h2>
 
             <div class="durability-grid">
@@ -111,9 +150,10 @@
     </section>
 
     <!-- 섹션 5: 제품 정보 (Spec) -->
-    <section class="spec-section">
+    <section class="spec-section" data-option-scope="orange">
         <div class="container">
-            <h2 class="section-title">제품 정보</h2>
+            <p class="orange-only-note">주황(봉담이) 전용 기존 상세 안내 · 흰색(친구들) 사양에는 적용되지 않습니다.</p>
+            <h2 class="section-title">주황(봉담이) 제품 정보</h2>
 
             <div class="spec-images">
                 <div class="spec-image">
@@ -137,7 +177,7 @@
                 </div>
                 <div class="spec-info">
                     <h3>디자인 옵션</h3>
-                    <p>주황 (봉담이)</p>
+                    <p>주황(봉담이)</p>
                 </div>
                 <div class="spec-info">
                     <h3>사이즈</h3>
@@ -168,7 +208,7 @@
             <img src="./images/jeju-6.jpg" alt="가족 또는 친구들이 리유저블백을 들고 함께 웃으며 걷는 뒷모습, 피크닉이나 나들이 가는 따뜻한 분위기의 사진" class="cta-bg">
             <div class="cta-content">
                 <h2 class="cta-title">나들이 가기 딱 좋은 날,</h2>
-                <p class="cta-subtitle">봉담이와 함께 가볍게 떠나볼까요?</p>
+                <p class="cta-subtitle">친구들 또는 봉담이와 함께 가볍게 떠나볼까요?</p>
                 <p class="cta-text">지루한 일상에 상큼한 비타민이 되어줄게요.<br>지금 바로 탐나는친구들 리유저블백을 만나보세요!</p>
                 <a href="https://pf.kakao.com/_uASVb/chat" target="_blank" class="cta-button">문의하기</a>
             </div>
